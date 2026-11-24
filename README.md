@@ -1,6 +1,6 @@
 # Raquel DC
 
-**Profesión / Especialidad**  
+**IT Engineer / DevOps (En curso)**  
 📍 Madrid, España · 🔗 www.linkedin.com/in/raquel-díaz-chávez 
 
 ## Perfil profesional
