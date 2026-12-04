@@ -1,7 +1,7 @@
 # Raquel Díaz Chávez
 
 **IT Engineer / DevOps (En curso)**  
-📍 Madrid, España · 🔗 www.linkedin.com/in/raquel-díaz-chávez 
+📍 Madrid, España
 
 ## Perfil profesional
 
