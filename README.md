@@ -6,7 +6,7 @@
 ## Perfil profesional
 
 Graduada en Tecnologías para la Sociedad de la Información por la UPM.
-Cursando Máster en DevOps y Ciberseguridad Cloud. 
+Cursando Máster en DevOps. 
 
 Persona organizada, orientada a resultados. Interés por DevOps y Ciberseguridad.
 
